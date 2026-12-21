@@ -30,7 +30,9 @@ Ao iniciar a conversa, o agente consulta a data e hora atuais, pergunta quais s√
    - Crie um novo aplicativo selecionando **"Meu aplicativo n√£o usa recursos de Power-up"**.
    - Copie a **API Key** e o **API Secret**.
    - Gere e autorize um **Token** de acesso.
+   - 
 3. **Gere sua chave do Gemini** gratuita no Google AI Studio.
+
 4. **Configure o ambiente local:**
    ```bash
    python -m venv .lab-dio

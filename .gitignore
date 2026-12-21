@@ -1,0 +1,5 @@
+.env
+.adk/
+.lab-dio/
+__pycache__/
+*.pyc
